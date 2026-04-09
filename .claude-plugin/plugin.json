@@ -1,0 +1,19 @@
+{
+  "name": "deck",
+  "version": "1.0.0",
+  "description": "Professional HTML presentation builder -- 5 themes, 14 slide types, 3-phase pipeline (Interview, Structure, Build). Outputs a single HTML file.",
+  "author": {
+    "name": "Owen Choi",
+    "url": "https://github.com/owenchoi-kr"
+  },
+  "repository": "https://github.com/owenchoi-kr/deck-plugin",
+  "license": "MIT",
+  "keywords": [
+    "presentation",
+    "slides",
+    "deck",
+    "ppt",
+    "html",
+    "keynote"
+  ]
+}
